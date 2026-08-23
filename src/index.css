@@ -1,0 +1,139 @@
+/* ============================================================
+   AI Text Summarizer — Global Design System
+   Dark premium theme with purple/blue gradient accents
+   ============================================================ */
+
+/* ---------- CSS Custom Properties ---------- */
+:root {
+  /* Colors */
+  --bg-base: #0a0b10;
+  --bg-surface: #111318;
+  --bg-card: #16181f;
+  --bg-card-hover: #1c1e27;
+  --bg-input: #13151c;
+  --bg-glass: rgba(22, 24, 31, 0.8);
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-medium: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(139, 92, 246, 0.3);
+
+  /* Text */
+  --text-primary: #f1f0f5;
+  --text-secondary: #9a96a8;
+  --text-muted: #5c5870;
+  --text-inverse: #0a0b10;
+
+  /* Accent — Purple/Indigo gradient palette */
+  --accent-1: #8b5cf6;       /* violet-500 */
+  --accent-2: #6366f1;       /* indigo-500 */
+  --accent-3: #a78bfa;       /* violet-400 */
+  --accent-glow: rgba(139, 92, 246, 0.2);
+  --accent-glow-strong: rgba(139, 92, 246, 0.35);
+
+  /* Gradients */
+  --grad-brand: linear-gradient(135deg, #8b5cf6 0%, #6366f1 50%, #4f46e5 100%);
+  --grad-brand-hover: linear-gradient(135deg, #a78bfa 0%, #818cf8 50%, #6366f1 100%);
+  --grad-text: linear-gradient(135deg, #c4b5fd 0%, #a5b4fc 100%);
+  --grad-card-border: linear-gradient(135deg, rgba(139,92,246,0.25), rgba(99,102,241,0.15), transparent);
+  --grad-hero: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(139,92,246,0.18) 0%, transparent 70%);
+  --grad-surface: linear-gradient(180deg, rgba(139,92,246,0.04) 0%, transparent 40%);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.4), 0 1px 2px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.5), 0 2px 6px rgba(0,0,0,0.3);
+  --shadow-lg: 0 10px 40px rgba(0,0,0,0.6), 0 4px 12px rgba(0,0,0,0.4);
+  --shadow-glow: 0 0 40px rgba(139, 92, 246, 0.2), 0 4px 20px rgba(0,0,0,0.5);
+  --shadow-btn: 0 4px 20px rgba(139, 92, 246, 0.4), 0 2px 8px rgba(0,0,0,0.4);
+  --shadow-btn-hover: 0 6px 30px rgba(139, 92, 246, 0.55), 0 2px 10px rgba(0,0,0,0.5);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.25s ease;
+  --transition-slow: 0.4s ease;
+}
+
+/* ---------- Reset & Base ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--bg-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Typography ---------- */
+h1, h2, h3, h4 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent-3);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--text-primary);
+}
+
+/* ---------- Scrollbar ---------- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-surface);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-medium);
+  border-radius: var(--radius-pill);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-1);
+}
